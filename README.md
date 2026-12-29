@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Mt. Fuji over a tropical ocean with a torii gate, palm leaves, hibiscus and sakura petals" src="assets/banner-light.svg" width="100%">
+</picture>
+
 # Hi, I'm Bruce Weygandt
 
 **Compliance engineer.** I'm a Forward Deployed Engineer at [Paramify](https://www.paramify.com), where I build the Python evidence fetchers and regex validators that prove FedRAMP 20x and CMMC controls with machine-readable evidence, and work with clients as they prepare for assessments.

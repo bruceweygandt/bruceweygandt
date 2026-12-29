@@ -33,6 +33,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [fedramp-20x-evidence-automation](https://github.com/bruceweygandt/fedramp-20x-evidence-automation) | Case study of how I automated FedRAMP 20x Moderate evidence: read-only fetchers with provenance metadata, completeness-first regex validators, a coverage CLI and an AI-assisted PR reviewer | Python, GitHub Actions, AWS, Azure, Google Workspace |
 | [Terraform-Compliance-as-Code-Project](https://github.com/bruceweygandt/Terraform-Compliance-as-Code-Project) | A three-tier AWS web app built entirely in Terraform, with two evidence fetchers (AWS API and Terraform state) and six regex validators that prove FedRAMP 20x KSI-CNA-RNT network traffic restriction from both sources | Terraform, AWS, Python |
 | [purview-action-update](https://github.com/paramify/purview-action-update) | Updates Microsoft Purview Compliance Manager improvement actions from Paramify. Compliance Manager has no write API, so the tool fills in the Action Update workbook for re-upload. It reads Paramify only and never connects to Microsoft 365. Published as Paramify open source. | Python |
 | [audit-assessment-converter](https://github.com/bruceweygandt/audit-assessment-converter) | Terminal UI that turns an auditor's CSV report into an audit assessment file ready to import into Paramify, with a live preview and demo data | Go |
